@@ -3,81 +3,61 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ada Pesan Buat Kamu ❤️</title>
+    <title>ADA PESAN DARI DENDI! 🤫</title>
     <style>
-        body {
-            margin: 0;
-            padding: 0;
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            background-color: #ffeef8;
-            color: #d63384;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            height: 100vh;
-            text-align: center;
-        }
-        .card {
-            background: white;
-            padding: 30px;
-            border-radius: 20px;
-            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
-            max-width: 85%;
-            width: 350px;
-        }
-        h1 {
-            font-size: 22px;
-            margin-bottom: 10px;
-        }
-        p {
-            font-size: 14px;
-            color: #6c757d;
-        }
-        button {
-            background-color: #d63384;
-            color: white;
-            border: none;
-            padding: 12px 25px;
-            font-size: 16px;
-            border-radius: 25px;
-            cursor: pointer;
-            font-weight: bold;
-            margin-top: 20px;
-            transition: 0.3s;
-        }
-        button:active {
-            transform: scale(0.95);
-        }
+        body { margin: 0; padding: 0; font-family: 'Segoe UI', sans-serif; background-color: #212529; color: #fff; display: flex; justify-content: center; align-items: center; height: 100vh; text-align: center; }
+        .card { background: #343a40; padding: 40px; border-radius: 20px; box-shadow: 0 4px 30px rgba(0,0,0,0.5); border: 2px solid #ff0050; max-width: 85%; width: 350px; }
+        h1 { font-size: 24px; color: #ff0050; text-shadow: 0 0 10px #ff0050; }
+        p { font-size: 14px; color: #ced4da; }
+        button { background-color: #ff0050; color: white; border: none; padding: 15px 30px; font-size: 16px; border-radius: 25px; cursor: pointer; font-weight: bold; margin-top: 25px; transition: 0.3s; box-shadow: 0 0 15px rgba(255, 0, 80, 0.5); }
+        button:active { transform: scale(0.95); box-shadow: 0 0 5px rgba(255, 0, 80, 0.2); }
     </style>
 </head>
 <body>
 
     <div class="card" id="main-card">
-        <h1>Halo Sayang! 🥰</h1>
-        <p>Aku ada pesan penting banget yang mau aku sampaiin ke kamu. Klik tombol di bawah ya!</p>
-        <button onclick="mulaiPrank()">Buka Pesan ✨</button>
+        <h1>GITA, AWAS! KODE TERAKTIVASI! 💀</h1>
+        <p>Anda sedang membuka sistem pertahanan rahasia. Jangan sentuh apapun, atau...</p>
+        <button onclick="mulaiPrankJail()">Nonaktifkan Protokol?</button>
     </div>
 
     <script>
-        function mulaiPrank() {
-            // Rentetan pop-up jail
-            alert("Hai cantik... 👋");
-            alert("Aku cuma mau bilang... 🫣");
-            alert("Kalau hari ini...");
-            alert("Kamu...");
-            alert("Kelihatan...");
-            alert("Makin...");
-            alert("Makin bau acem karena belum mandi wkwk! 😜 bleee~");
-            alert("Bercanda sayang! Jangan marah yaaa ❤️");
+        function mulaiPrankJail() {
+            // Sesi 1: Alert Beruntun & Tak Terhindarkan
+            alert("Memulai Protokol Prank Tingkat SEVERE...");
+            alert("Peringatan: Sistem mendeteksi Gita sedang mengabaikan Dendi. Ini dilarang.");
+            alert("Memproses hukuman...");
+            alert("Hukuman 1: Gita harus mandi air dingin besok pagi! (Jangan lupa klik OK)");
+            alert("Hukuman 2: Gita harus traktir Dendi mie ayam level 10! (Klik OK lagi)");
+            alert("Sistem mengunci browser...");
             
-            // Mengubah isi halaman setelah tombol OK terakhir diklik
+            // Sesi 2: Sesi Pertanyaan Tak Terhingga (Kecuali Gita menjawab Benar)
+            var nackal = true;
+            while (nackal) {
+                var denda = prompt("Agar browser ini kembali normal, jawab pertanyaan berikut:\n\nSiapa pacar Gita yang paling ganteng sejagat raya?\n\n(Ketik 'Dendi' untuk menyerah)");
+                
+                if (denda && denda.toLowerCase() === "dendi") {
+                    alert("Jawaban DITERIMA. Sistem sedang diretas oleh Dendi secara damai.");
+                    nackal = false; // Keluar dari loop
+                } else if (denda === null) {
+                    // Tombol Cancel diklik, berikan peringatan nakal
+                    alert("Peringatan: MENCOBA MELARIKAN DIRI. Prank Level dinaikkan ke MAX.");
+                } else {
+                    // Jawaban salah
+                    alert("Jawaban SALAH! Sistem menolak melepaskan Gita. Silakan coba lagi.");
+                }
+            }
+
+            // Sesi 3: Akhir yang Manis & Kejutan
             document.getElementById("main-card").innerHTML = `
-                <h1>Love You! 😘</h1>
-                <p>Jangan cemberut gitu dong, makin cantik tau! Cepat mandi sana, nanti kita jalan-jalan ya. ❤️</p>
+                <h1 style="color: #00f0ff; text-shadow: 0 0 10px #00f0ff;">SYSTEM RESTORED! ❤️</h1>
+                <p>Browser Anda sudah normal kembali, tapi hati Dendi tetap 'error' karena kamu. Hehe.</p>
+                <button onclick="location.reload()">Reset Sistem?</button>
             `;
         }
     </script>
 
 </body>
 </html>
+
 
